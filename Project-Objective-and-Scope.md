@@ -14,4 +14,4 @@ To guide us through our development process, we will be using Jira for project m
 Create an overall product backlog using Jira 
 Create sprint planning documentation 
 Complete sprint meetings and retrospectives to review completed tasks and adjust future sprint plans 
-Create a risk management plan 
+Create a risk management plan
