@@ -1,5 +1,5 @@
 # Sprint 1 (October 25)
-- Keeping track of high scores
+- Keeping track of player high scores
 - Choice to keep playing or quit upon death in game
 
 # Sprint 2 (November 1)
