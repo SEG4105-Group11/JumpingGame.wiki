@@ -1,8 +1,9 @@
 # Sprint 1 (October 25)
-- Non-functional options/settings menu (only visual)
+- Keeping track of high scores
 - Choice to keep playing or quit upon death in game
 
 # Sprint 2 (November 1)
+- Non-functional options/settings menu (only visual)
 - New graphics and audio for each level of the game
 
 # Sprint 3 (November 8)
