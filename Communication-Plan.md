@@ -1,5 +1,3 @@
-# Communication Plan
-
 A communication plan is a crucial part of the undertaking of a project. It ensures that all members of the team as well as stakeholders of the project are on the same page about what needs to be done within the project.
 
 In addition to daily stand-up, reviews, and retrospectives, we plan on implementing a few additional communication channels and standards:
