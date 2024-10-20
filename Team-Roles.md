@@ -1,4 +1,4 @@
-The contributor's are outlined below:
+The contributors are outlined below:
 
 |Name|Student Number|Role|
 |----|--------------|----|
