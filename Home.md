@@ -10,4 +10,4 @@ The contributor's are outlined below:
 |Haris Vohra|300174288|Scrum Master|
 |Matthew Sia|300192570|Developer|
 |Benjamin Gabriel|300186031|Developer|
-|Ghait Ouled Amar Ben Cheikh||Developer|
+|Ghait Ouled Amar Ben Cheikh|300226766|Developer|
