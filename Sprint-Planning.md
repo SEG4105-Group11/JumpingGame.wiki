@@ -5,11 +5,11 @@ Goal:
 Complete highest priority stories with the most future dependencies.
 
 ## Risks
-Unrealistic Deadlines
+**Unrealistic Deadlines**
 * First sprint working with this project so estimates may be unrealistic
 * Risk will be mitigated by active communication and adjustment of sprint goals as necessary
 
-Team Member's Other Time Commitments
+**Team Member's Other Time Commitments**
 * Team members might not be able to hit goals if there are other more pressing issues that appear
 * Risk will be mitigated by active communication and adjustment of sprint goals as necessary
 
@@ -30,11 +30,10 @@ Nov. 2, 2024 - Nov. 9, 2024
 Goal:
 
 ## Risks
-Unrealistic Deadlines
-* First sprint working with this project so estimates may be unrealistic
+**Unrealistic Deadlines**
 * Risk will be mitigated by active communication and adjustment of sprint goals as necessary
 
-Team Member's Other Time Commitments
+**Team Member's Other Time Commitments**
 * Team members might not be able to hit goals if there are other more pressing issues that appear
 * Risk will be mitigated by active communication and adjustment of sprint goals as necessary
 
@@ -53,11 +52,10 @@ Nov. 9, 2024 - Nov. 16, 2024
 Goal:
 
 ## Risks
-Unrealistic Deadlines
-* First sprint working with this project so estimates may be unrealistic
+**Unrealistic Deadlines**
 * Risk will be mitigated by active communication and adjustment of sprint goals as necessary
 
-Team Member's Other Time Commitments
+**Team Member's Other Time Commitments**
 * Team members might not be able to hit goals if there are other more pressing issues that appear
 * Risk will be mitigated by active communication and adjustment of sprint goals as necessary
 
@@ -76,11 +74,10 @@ Nov. 16, 2024 - Nov. 23, 2024
 Goal:
 
 ## Risks
-Unrealistic Deadlines
-* First sprint working with this project so estimates may be unrealistic
+**Unrealistic Deadlines**
 * Risk will be mitigated by active communication and adjustment of sprint goals as necessary
 
-Team Member's Other Time Commitments
+**Team Member's Other Time Commitments**
 * Team members might not be able to hit goals if there are other more pressing issues that appear
 * Risk will be mitigated by active communication and adjustment of sprint goals as necessary
 
