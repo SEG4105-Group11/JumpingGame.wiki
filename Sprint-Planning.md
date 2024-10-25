@@ -15,9 +15,3 @@ Complete highest priority stories with the most future dependencies.
 | Settings Page | [JUMP-4](https://seg-4105-group-11.atlassian.net/browse/JUMP-4) | 2 | Matthew |
 | Customize Key Binds for Each User Action | [JUMP-2](https://seg-4105-group-11.atlassian.net/browse/JUMP-2) | 3 | Matthew |
 | Display the difficulty levels available | [JUMP-13](https://seg-4105-group-11.atlassian.net/browse/JUMP-13) | 5 | Ghait |
-
-Dependencies and Risks:
--
-
-Review and Approval:
-- 
