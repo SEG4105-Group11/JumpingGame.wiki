@@ -88,5 +88,3 @@ Once stories are complete, they will be moved to the review and approval stage w
 ## Sprint Stories
 | Story | Jira Ticket | Story Points | Assignee |
 | ----- | ----------- | ------------ | -------- |
-| Game Navigation | [JUMP-10](https://seg-4105-group-11.atlassian.net/browse/JUMP-10) | | |
-| UI Changes for Clear State Indication | [JUMP-8](https://seg-4105-group-11.atlassian.net/browse/JUMP-8) | | |
