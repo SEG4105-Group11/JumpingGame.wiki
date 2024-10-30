@@ -19,9 +19,10 @@ Once stories are complete, they will be moved to the review and approval stage w
 ## Sprint Stories
 | Story | Jira Ticket | Story Points | Assignee |
 | ----- | ----------- | ------------ | -------- |
-| High Scores Page | [JUMP-9](https://seg-4105-group-11.atlassian.net/browse/JUMP-9) | 3 | Benjamin |
-| Settings Page | [JUMP-4](https://seg-4105-group-11.atlassian.net/browse/JUMP-4) | 2 | Matthew |
-| Customize Key Binds for Each User Action | [JUMP-2](https://seg-4105-group-11.atlassian.net/browse/JUMP-2) | 3 | Matthew |
+| Collision Indicators | [JUMP-8](https://seg-4105-group-11.atlassian.net/browse/JUMP-8) | 1 | Matthew |
+| High Scores | [JUMP-9](https://seg-4105-group-11.atlassian.net/browse/JUMP-9) | 2 | Matthew |
+| Game Navigation | [JUMP-9](https://seg-4105-group-11.atlassian.net/browse/JUMP-10) | 3 | Matthew |
+| Settings Page | [JUMP-4](https://seg-4105-group-11.atlassian.net/browse/JUMP-4) | 3 | Benjamin |
 | Display the difficulty levels available | [JUMP-13](https://seg-4105-group-11.atlassian.net/browse/JUMP-13) | 5 | Ghait |
 
 # Sprint 2
