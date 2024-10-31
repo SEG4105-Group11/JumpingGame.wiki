@@ -3,15 +3,22 @@ This risk management plan is set to outline any uncertainties that can positivel
 
 # Risk Inventory
 
-Unrealistic Deadlines
+## Unrealistic Deadlines
 
-Team Member's Other Time Commitments
+## Team Member's Other Time Commitments
 
-Changes done based on stakeholder feedback
+## Changes done based on stakeholder feedback
 
 
 
 # Risk Breakdown
+
+
+## Unrealistic Deadlines
+
+## Team Member's Other Time Commitments
+
+## Changes done based on stakeholder feedback
 
 
 # Effort Estimates
