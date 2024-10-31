@@ -15,10 +15,13 @@ This risk management plan is set to outline any uncertainties that can positivel
 
 
 ## Unrealistic Deadlines
-- 
+- There's a lot of functionality to implement in a short period of time.
+
 ## Team Member's Other Time Commitments
+- Team members have time commitments towards other courses, capstone, and personal life
 
 ## Changes done based on stakeholder feedback
+- Stakeholder feedback might require major changes, we might not have enough time to complete changes even though they are critical.
 
 
 # Effort Estimates
