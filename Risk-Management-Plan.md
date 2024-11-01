@@ -56,6 +56,9 @@ Not enough testing
 
 
 # Dependencies and Triggers
+Testing and Bugs are dependent on the "unrealistic deadlines" risk, because if we are unable to complete the project, then how could we test and identify bugs.
+
+Changes done based on stakeholder feedback is dependent on unrealistic deadlines.
 
 
 # Resolution Criteria
