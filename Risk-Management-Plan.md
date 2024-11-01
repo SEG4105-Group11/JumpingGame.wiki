@@ -3,15 +3,11 @@ This risk management plan is set to outline any uncertainties that can positivel
 
 # Risk Inventory
 
-## Unrealistic Deadlines
-
-## Team Member's Other Time Commitments
-
-## Changes done based on stakeholder feedback
-
-## Bugs 
-
-## Not enough testing
+Unrealistic Deadlines
+Team Member's Other Time Commitments
+Changes done based on stakeholder feedback
+Bugs 
+Not enough testing
 
 
 
