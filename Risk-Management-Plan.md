@@ -63,6 +63,17 @@ Not enough testing
 
 # Risk Timeline
 
+Unrealistic Deadlines --- Done by November 4th
+
+Team Member's Other Time Commitments --- Done by November 2nd (CRITICAL)
+
+Changes done based on stakeholder feedback --- Done by November 7th
+
+Bugs --- Done by November 10th 
+
+Not enough testing --- Done by November 10th
+
+
 
 # Dependencies and Triggers
 Testing and Bugs are dependent on the "unrealistic deadlines" risk, because if we are unable to complete the project, then how could we test and identify bugs.
