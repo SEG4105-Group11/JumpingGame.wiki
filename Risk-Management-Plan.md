@@ -36,15 +36,11 @@ Not enough testing
 - We also don't have the time to build unit tests, so we rely on manual test cases which disables us to know our code coverage and our testing is based on what the tester tests.
 
 # Effort Estimates
-Unrealistic Deadlines
-
-Team Member's Other Time Commitments
-
-Changes done based on stakeholder feedback 
-
-Bugs 
-
-Not enough testing
+| Risk | Mitigation | Effort estimation | Justification | 
+| ---- | ---------- | ----------------- | ------------- |
+| Team Member's Other Time Commitments | Assign more work to compensate for the unavailability of the team member | 3 hours | If a team member is not able to complete their assigned tasks because of other commitments, we will hold a few meetings to discuss the new task assignment policies |
+| Bugs | Debug Sprint | 0.5 week | Focus on fixing all the bugs encountered initially slows down progress and hurts the team's ability to deliver software at a fast pace. If software defects start to hinder our ability to make forward progress, we will dedicate a full sprint to close all the problematic bugs. |
+| Not enough testing | Testing Sprint | 0.5 week | Similar to fixing bugs, writing tests initially slows down progress tremendously and is a major maintenance burden. If major bugs start to become more frequent, we will dedicate half a week to write the essential integration and unit tests. |
 
 
 # Risk Owner Assignments
@@ -61,18 +57,12 @@ Not enough testing
 
 
 # Risk Timeline
-
-Unrealistic Deadlines --- Done by November 4th
-
-Team Member's Other Time Commitments --- Done by November 2nd (CRITICAL)
-
-Changes done based on stakeholder feedback --- Done by November 7th
-
-Bugs --- Done by November 10th 
-
-Not enough testing --- Done by November 10th
-
-
+| Risk | Mitigation Task | Risk Review | 
+| ---- | --------------- | ----------- |
+| Team Member's Other Time Commitments | Hold a reorganization meeting with the development team and assign new roles | Post Sprint #2 |  
+| Unrealistic Deadlines | Reduce the amount of work in future sprints | Post Sprint #2 |
+| Bugs | Hold a debugging sprint | Post Sprint #3 |
+| Not enough testing | Hold a testing sprint | Post Sprint #3 | 
 
 # Dependencies and Triggers
 Testing and Bugs are dependent on the "unrealistic deadlines" risk, because if we are unable to complete the project, then how could we test and identify bugs.
