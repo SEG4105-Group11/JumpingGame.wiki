@@ -62,4 +62,5 @@ Not enough testing
 
 
 # Review and Approval
+Akarsh - Product Owner will be having a chat with Haris - Scrum Master to discuss the risk management plan. If Akarsh doesn't approve the risk management plan, modifications by Haris and DEVs will be made. Another meeting will be held between Akarsh and Haris, once Akarsh approves, we can move forward (or the cycle of modifying the risk plan repeats).
 
