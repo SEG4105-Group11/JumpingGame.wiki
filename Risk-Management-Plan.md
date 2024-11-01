@@ -9,6 +9,10 @@ This risk management plan is set to outline any uncertainties that can positivel
 
 ## Changes done based on stakeholder feedback
 
+## Bugs 
+
+## Not enough testing
+
 
 
 # Risk Breakdown
@@ -24,10 +28,28 @@ This risk management plan is set to outline any uncertainties that can positivel
 - Stakeholder feedback might require major changes, we might not have enough time to complete changes even though they are critical.
 
 
+## Bugs
+- Our changes could potentially cause bugs in the system.
+
+## Not enough testing
+- Due to tight timing, we might not have enough time for testing.
+- We also don't have the time to build unit tests, so we rely on manual test cases which disables us to know our code coverage and our testing is based on what the tester tests.
+
 # Effort Estimates
 
 
+
 # Risk Owner Assignments
+## Ben 
+Unrealistic Deadlines
+Team Member's Other Time Commitments
+
+## Mathew
+Changes done based on stakeholder feedback
+Bugs 
+
+##Gaith
+Not enough testing
 
 
 # Risk Timeline
