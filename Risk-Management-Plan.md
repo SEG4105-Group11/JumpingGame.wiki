@@ -3,37 +3,29 @@ This risk management plan is set to outline any uncertainties that can positivel
 
 # Risk Inventory
 
-Unrealistic Deadlines
+- Unrealistic Deadlines
 
-Team Member's Other Time Commitments
+- Team Member's Other Time Commitments
 
-Changes done based on stakeholder feedback
+- Changes done based on stakeholder feedback
 
-Bugs 
+- Bugs 
 
-Not enough testing
+- Not enough testing
 
 
 
 # Risk Breakdown
 
 
-## Unrealistic Deadlines
-- There's a lot of functionality to implement in a short period of time.
+| Risk | Description |
+| ---- | ----------- |
+| Unrealistic Deadlines | There's a lot of functionality to implement in a short period of time |
+| Team Member's Other Time Commitments | Team members have time commitments towards other courses, capstone, and personal life |
+| Changes done based on stakeholder feedback | Stakeholder feedback might require major changes, we might not have enough time to complete changes even though they are critical |
+| Bugs | Our changes could potentially cause bugs in the system |
+| Not enough testing | Due to tight timing, we might not have enough time for testing<br/>We also don't have the time to build unit tests, so we rely on manual test cases which disables us to know our code coverage and our testing is based on what the tester tests |
 
-## Team Member's Other Time Commitments
-- Team members have time commitments towards other courses, capstone, and personal life
-
-## Changes done based on stakeholder feedback
-- Stakeholder feedback might require major changes, we might not have enough time to complete changes even though they are critical.
-
-
-## Bugs
-- Our changes could potentially cause bugs in the system.
-
-## Not enough testing
-- Due to tight timing, we might not have enough time for testing.
-- We also don't have the time to build unit tests, so we rely on manual test cases which disables us to know our code coverage and our testing is based on what the tester tests.
 
 # Effort Estimates
 | Risk | Mitigation | Effort estimation | Justification | 
@@ -44,16 +36,11 @@ Not enough testing
 
 
 # Risk Owner Assignments
-## Ben 
-Unrealistic Deadlines
-Team Member's Other Time Commitments
-
-## Mathew
-Changes done based on stakeholder feedback
-Bugs 
-
-## Gaith
-Not enough testing
+| Member | Assignment |
+|-|-|
+| Ben | <ul><li>Unrealistic Deadlines</li><li>Team Member's Other Time Commitments</li></ul> |
+| Mathew | <ul><li>Changes done based on stakeholder feedback</li><li>Bugs</li></ul> | 
+| Gaith | <ul><li>Not enough testing</li></ul> |
 
 
 # Risk Timeline
