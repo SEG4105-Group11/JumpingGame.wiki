@@ -36,16 +36,15 @@ Not enough testing
 - We also don't have the time to build unit tests, so we rely on manual test cases which disables us to know our code coverage and our testing is based on what the tester tests.
 
 # Effort Estimates
-Unrealistic Deadlines --- 2 hours
+Unrealistic Deadlines
 
-Team Member's Other Time Commitments --- 6 hours
+Team Member's Other Time Commitments
 
-Changes done based on stakeholder feedback ---- 8 hours
+Changes done based on stakeholder feedback 
 
-Bugs --- 4 hours
+Bugs 
 
-Not enough testing -- 6.25 hours
-
+Not enough testing
 
 
 # Risk Owner Assignments
