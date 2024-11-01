@@ -48,7 +48,7 @@ Team Member's Other Time Commitments
 Changes done based on stakeholder feedback
 Bugs 
 
-##Gaith
+## Gaith
 Not enough testing
 
 
