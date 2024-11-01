@@ -83,6 +83,16 @@ Changes done based on stakeholder feedback is dependent on unrealistic deadlines
 
 # Resolution Criteria
 
+Unrealistic Deadlines ---- Our project goals are modified so that we have work which is suitable for the deadlines. For example, we confirm that our project only needs 40 hours of DEV Work at the most given that we only have 40 DEV hours for this project. This way, we can have a very high likelihood of success.
+
+Team Member's Other Time Commitments ---- We have every team member (DEV and Product Owner and Scrum Master) to allocate a fixed amount of weekly hours and have them schedule their days beforehand to fit the working hours for this project. That way we don't have to worry about someone not being able to get work done due to them needing to take their pet dolphin for a swim.
+
+Changes done based on stakeholder feedback ---- We ask for stakeholder feedback midway through every sprint (every thursday), this way we can work based on stakeholder feedback quickly opposed to waiting towards the end of the project (about sprint week 2) to ask for feedback.
+
+Bugs --- We manually test every additional method/function we add to our code, this way we can identify bugs early on and fix them. We also have a higher chance of identifying and fixing the bugs before they are integrated with the rest of the system.
+
+Not enough testing ---- write test cases for every functionality, review test cases by all team members and stakeholders to ensure maximum coverage of functionality. Test all test cases 10 times to ensure consistency in results. 
+
 
 
 # Review and Approval
