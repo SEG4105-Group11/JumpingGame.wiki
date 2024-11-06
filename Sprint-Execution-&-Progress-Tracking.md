@@ -24,18 +24,19 @@ If a task is scheduled for later or for the next sprint, we mark it as "To Do"
 
 
 # Effort Estimates
-
+// Haris will copy paste from the JIRA thingy
 
 # Burndown Chart
+<img width="936" alt="Screen Shot 2024-11-06 at 11 42 49 AM" src="https://github.com/user-attachments/assets/f238f59e-0205-4ca5-8b99-0af3e4a796b5">
 
 
 # Daily Stand-Up Summaries
 We had 2 sprint meetings. Rather than speaking daily on a meeting, we decided to keep up with each other via text on a discord channel.
 During the meetings, we established the progress update and built upon what tasks are remaining for the sprint, who can handle them, and by what time they could deliver them.
 
-Meeting 1 notes:
+Meeting 1 Wednesday Nov 6 notes:
 
-Meeting 2 notes:
+Meeting 2 Friday Nov 8 notes:
 
 
 # Dependencies and Blockers
