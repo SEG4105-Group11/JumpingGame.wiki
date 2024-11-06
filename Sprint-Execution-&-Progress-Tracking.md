@@ -27,7 +27,7 @@ If a task is scheduled for later or for the next sprint, we mark it as "To Do"
 // Haris will copy paste from the JIRA thingy
 
 # Burndown Chart
-<img width="936" alt="Screen Shot 2024-11-06 at 11 42 49 AM" src="https://github.com/user-attachments/assets/f238f59e-0205-4ca5-8b99-0af3e4a796b5">
+<img width="1397" alt="Screenshot 2024-11-06 at 11 46 59 AM" src="https://github.com/user-attachments/assets/2e4485c6-04fa-4590-abb5-cbe0a7d35465">
 
 
 # Daily Stand-Up Summaries
