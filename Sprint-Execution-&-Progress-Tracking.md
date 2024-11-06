@@ -30,6 +30,12 @@ If a task is scheduled for later or for the next sprint, we mark it as "To Do"
 
 
 # Daily Stand-Up Summaries
+We had 2 sprint meetings. Rather than speaking daily on a meeting, we decided to keep up with each other via text on a discord channel.
+During the meetings, we established the progress update and built upon what tasks are remaining for the sprint, who can handle them, and by what time they could deliver them.
+
+Meeting 1 notes:
+
+Meeting 2 notes:
 
 
 # Dependencies and Blockers
