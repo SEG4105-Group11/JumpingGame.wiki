@@ -39,6 +39,10 @@ Meeting 2 notes:
 
 
 # Dependencies and Blockers
+Various JUMPs (JUMP-2, JUMP-5, JUMP-6) are reliant on JUMP-4 Settings Page.
+As these JUMPs involve adding elements and functionality via the settings page, like the user would click on the settings page and then be lead to how he could change the music settings, game sounds, and customize their keybinds.
+The contingency would be that we are set to prioritze the implementation of JUMP-4 Settings Page before the completion of any other JUMP. We would also have all DEVs to work on the Settings Page so that we could get the job done and get it done on time as this is a critical task. So we utilize the Xtreme Programming principle of peer programming where we would have all 3 of our DEVs work on the same task.
+
 
 
 # Acceptance Criteria Verification
