@@ -47,9 +47,12 @@ The contingency would be that we are set to prioritze the implementation of JUMP
 
 
 # Acceptance Criteria Verification
+// Haris will add this from the JIRA
 
 
 # Sprint Review and Retrospective Preparation
+// Friday lets do it after class.
 
 
 # Stakeholder Feedback and Approval
+// done with Akarsh, ask u again on friday
