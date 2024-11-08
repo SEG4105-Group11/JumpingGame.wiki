@@ -51,12 +51,24 @@ The contingency would be that we are set to prioritze the implementation of JUMP
 
 
 # Acceptance Criteria Verification
-// Haris will add this from the JIRA
-
+All tasks that were completed was demoed and verified by the product owner based on each tickets respective acceptance criteria. Each pull request was also approved and merged in by the product owner during the demo and verification meeting.
 
 # Sprint Review and Retrospective Preparation
-// Friday lets do it after class.
+## What have we done well?
+* Very good at working independently
+* Successfully completed all target tasks
+* Good at integrating work without any issue or merge conflicts
+* Good at creating bug free code
+* Good at staying on top of deliverables during the sprint process
+* Have been successful at completing high value tasks early in the sprint
+* Good team communication and teamwork
 
+## What should we change?
+* Add more comments to Jira during task progression
+* Encourage discussions between team members for clarification or assistance on tasks
+
+## What should we stop doing?
+N/A
 
 # Stakeholder Feedback and Approval
-// done with Akarsh, ask u again on friday
+Game development is progressing well and as expected. Through ongoing discussions, we are all up to date on each others progress and helping with any blocker that arise. So far the team has been able to work well independently without running into any major issues however we have set up the appropriate stand up practices to identify any issues as they come up. The first sprint was successful in terms of the task completion as we were able to complete all of our target stories before closing the sprint.
