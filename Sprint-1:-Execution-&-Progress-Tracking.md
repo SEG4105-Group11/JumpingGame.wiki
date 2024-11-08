@@ -90,4 +90,10 @@ Each pull request was also approved and merged in by the product owner during th
 N/A
 
 # Stakeholder Feedback and Approval
-Game development is progressing well and as expected. Through ongoing discussions, we are all up to date on each others progress and helping with any blocker that arise. So far the team has been able to work well independently without running into any major issues however we have set up the appropriate stand up practices to identify any issues as they come up. The first sprint was successful in terms of the task completion as we were able to complete all of our target stories before closing the sprint.
+Game development is progressing well and as expected.
+
+Through ongoing discussions, we are all up to date on each others progress and helping with any blocker that arise.
+
+So far the team has been able to work well independently without running into any major issues however we have set up the appropriate stand up practices to identify any issues as they come up.
+
+The first sprint was successful in terms of the task completion as we were able to complete all of our target stories before closing the sprint.
