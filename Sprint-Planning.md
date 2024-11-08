@@ -21,7 +21,7 @@ Once stories are complete, they will be moved to the review and approval stage w
 | ----- | ----------- | ------------ | -------- |
 | Collision Indicators | [JUMP-8](https://seg-4105-group-11.atlassian.net/browse/JUMP-8) | 1 | Matthew |
 | High Scores | [JUMP-9](https://seg-4105-group-11.atlassian.net/browse/JUMP-9) | 2 | Matthew |
-| Game Navigation | [JUMP-9](https://seg-4105-group-11.atlassian.net/browse/JUMP-10) | 3 | Matthew |
+| Game Navigation | [JUMP-10](https://seg-4105-group-11.atlassian.net/browse/JUMP-10) | 3 | Matthew |
 | Settings Page | [JUMP-4](https://seg-4105-group-11.atlassian.net/browse/JUMP-4) | 3 | Benjamin |
 | Display the difficulty levels available | [JUMP-13](https://seg-4105-group-11.atlassian.net/browse/JUMP-13) | 5 | Ghait |
 
