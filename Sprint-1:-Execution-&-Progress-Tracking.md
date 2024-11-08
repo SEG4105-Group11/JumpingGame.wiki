@@ -40,7 +40,7 @@ During the meetings, we established the progress update and built upon what task
 
 Meeting 1 Wednesday Nov 6 notes:
 * Did a stand-up and discussed ongoing tasks
-*Developer tasks were successful.
+* Developer tasks were successful.
 * Challenges: familizarizing and understanding code base and libraries
 * Scrum Master and Product Owner played the game, we didn't find any bugs and were happy with progress.
 
