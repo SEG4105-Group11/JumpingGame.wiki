@@ -16,7 +16,7 @@ Complete highest priority stories with the most future dependencies.
 ## Review and Approval
 Once stories are complete, they will be moved to the review and approval stage where Akarsh or Haris will review the completed implementation. After review and validation by a peer, the reviewer will close the PR in GitHub and the Jira ticket as well.
 
-## Sprint Stories
+## Sprint Target Stories
 | Story | Jira Ticket | Story Points | Assignee |
 | ----- | ----------- | ------------ | -------- |
 | Collision Indicators | [JUMP-8](https://seg-4105-group-11.atlassian.net/browse/JUMP-8) | 1 | Matthew |
@@ -24,6 +24,12 @@ Once stories are complete, they will be moved to the review and approval stage w
 | Game Navigation | [JUMP-10](https://seg-4105-group-11.atlassian.net/browse/JUMP-10) | 3 | Matthew |
 | Settings Page | [JUMP-4](https://seg-4105-group-11.atlassian.net/browse/JUMP-4) | 3 | Benjamin |
 | Display the difficulty levels available | [JUMP-13](https://seg-4105-group-11.atlassian.net/browse/JUMP-13) | 5 | Ghait |
+
+## Sprint Completed Stories
+| Story | Jira Ticket | Story Points |
+| ----- | ----------- | ------------ |
+| Settings Page | [JUMP-4](https://seg-4105-group-11.atlassian.net/browse/JUMP-4) | 3 |
+| Display the difficulty levels available | [JUMP-13](https://seg-4105-group-11.atlassian.net/browse/JUMP-13) | 5 |
 
 # Sprint 2
 Nov. 2, 2024 - Nov. 9, 2024
