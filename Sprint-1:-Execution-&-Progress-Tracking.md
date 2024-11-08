@@ -38,7 +38,9 @@ If a task is scheduled for later or for the next sprint, we mark it as "To Do"
 
 
 # Daily Stand-Up Summaries
-We had 2 sprint meetings. Rather than speaking daily on a meeting, we decided to keep up with each other via text on a discord channel.
+We had 2 sprint meetings.
+
+Rather than speaking daily on a meeting, we decided to keep up with each other via text on a discord channel.
 
 During the meetings, we established the progress update and built upon what tasks are remaining for the sprint, who can handle them, and by what time they could deliver them.
 
@@ -54,13 +56,21 @@ Meeting 2 Friday Nov 8 Notes:
 
 # Dependencies and Blockers
 Various JUMPs (JUMP-2, JUMP-5, JUMP-6) are reliant on JUMP-4 Settings Page.
+
 As these JUMPs involve adding elements and functionality via the settings page, like the user would click on the settings page and then be lead to how he could change the music settings, game sounds, and customize their keybinds.
-The contingency would be that we are set to prioritze the implementation of JUMP-4 Settings Page before the completion of any other JUMP. We would also have all DEVs to work on the Settings Page so that we could get the job done and get it done on time as this is a critical task. So we utilize the Xtreme Programming principle of peer programming where we would have all 3 of our DEVs work on the same task.
+
+The contingency would be that we are set to prioritze the implementation of JUMP-4 Settings Page before the completion of any other JUMP.
+
+We would also have all DEVs to work on the Settings Page so that we could get the job done and get it done on time as this is a critical task.
+
+So we utilize the Xtreme Programming principle of peer programming where we would have all 3 of our DEVs work on the same task.
 
 
 
 # Acceptance Criteria Verification
-All tasks that were completed was demoed and verified by the product owner based on each tickets respective acceptance criteria. Each pull request was also approved and merged in by the product owner during the demo and verification meeting.
+All tasks that were completed was demoed and verified by the product owner based on each tickets respective acceptance criteria.
+
+Each pull request was also approved and merged in by the product owner during the demo and verification meeting.
 
 # Sprint Review and Retrospective Preparation
 ## What have we done well?
