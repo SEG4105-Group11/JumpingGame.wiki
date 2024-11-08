@@ -24,7 +24,11 @@ If a task is scheduled for later or for the next sprint, we mark it as "To Do"
 
 
 # Effort Estimates
-// Haris will copy paste from the JIRA thingy
+| Task | Effort Estimate |
+| ---- | -------- |
+| [JUMP-4 - Settings Page]| 2 Days |
+| [JUMP-2 Customize Key Binds](https://seg-4105-group-11.atlassian.net/browse/JUMP-2) | 3 Days |
+| [JUMP 13 - Difficulty Levels Display](https://seg-4105-group-11.atlassian.net/browse/JUMP-13) | 5 Days |
 
 # Burndown Chart
 <img width="1397" alt="Screenshot 2024-11-06 at 11 46 59 AM" src="https://github.com/user-attachments/assets/2e4485c6-04fa-4590-abb5-cbe0a7d35465">
