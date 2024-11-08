@@ -26,7 +26,7 @@ If a task is scheduled for later or for the next sprint, we mark it as "To Do"
 # Effort Estimates
 | Task | Effort Estimate |
 | ---- | -------- |
-| [JUMP-4 - Settings Page]| 2 Days |
+| [JUMP-4 - Settings Page](https://seg-4105-group-11.atlassian.net/browse/JUMP-4)| 2 Days |
 | [JUMP-2 Customize Key Binds](https://seg-4105-group-11.atlassian.net/browse/JUMP-2) | 3 Days |
 | [JUMP 13 - Difficulty Levels Display](https://seg-4105-group-11.atlassian.net/browse/JUMP-13) | 5 Days |
 
