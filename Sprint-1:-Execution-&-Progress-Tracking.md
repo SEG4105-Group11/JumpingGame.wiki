@@ -18,8 +18,11 @@ Complete the highest priority stories
 # Task Progress Tracking
 
 We are updating task progress via JIRA.
+
 Once a task is complete, we mark it as "DONE".
+
 If a task is in progress, we mark it as "IN PROGRESS"
+
 If a task is scheduled for later or for the next sprint, we mark it as "To Do"
 
 
