@@ -39,8 +39,10 @@ We had 2 sprint meetings. Rather than speaking daily on a meeting, we decided to
 During the meetings, we established the progress update and built upon what tasks are remaining for the sprint, who can handle them, and by what time they could deliver them.
 
 Meeting 1 Wednesday Nov 6 notes:
+* Did a stand-up and discussed ongoing tasks
 
-Meeting 2 Friday Nov 8 notes:
+Meeting 2 Friday Nov 8 Notes:
+* Complete retrospective and planned the next sprint
 
 
 # Dependencies and Blockers
