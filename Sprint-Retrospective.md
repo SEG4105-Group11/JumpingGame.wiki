@@ -36,6 +36,7 @@ One of the challenges was that sometimes it took some time for people to update 
 
 <!-- Evaluate the efficiency of sprint processes, such as sprint planning, daily stand-ups, and task tracking. Identify any bottlenecks or areas that slowed progress. Reflect on the use of project management tools (e.g., JIRA) for tracking and reporting, suggesting any improvements for tool usage in the next sprint. -->
 
+A lot of tasks were finished, so the process was effective.
 
 # Action Items for Continuous Improvement
 
@@ -52,3 +53,6 @@ One of the challenges was that sometimes it took some time for people to update 
 # Stakeholder Feedback Integration
 
 <!-- Summarize any feedback received from stakeholders (e.g., Product Owner), including adjustments that were or will be made to align with stakeholder expectations. Describe any proposed changes to enhance stakeholder involvement or feedback collection in upcoming sprints. -->
+
+Product owner is satisfied with our work.
+
