@@ -37,6 +37,13 @@ Using JIRA correctly to assign tasks to developers was a hugely beneficial for t
 
 <!-- Propose specific actions that the team will take to improve in the next sprint, based on the lessons learned. Assign team members to each improvement action to ensure accountability and implementation in future sprints. -->
 
+* Enhance team communication and collaboration
+  * _Assignee_: Haris
+  * _Description_: Encourage more active communication between team members to ensure alignment on project tasks.
+
+* Knowledge sharing
+  * _Assignee_: Matthew
+  * _Description_: Set up knowledge sharing meetings to familiarize the development team with the codebase.
 
 # Stakeholder Feedback Integration
 
