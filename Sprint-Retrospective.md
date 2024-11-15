@@ -6,7 +6,12 @@
 # Challenges and Obstacles
 
 <!-- Describe any significant challenges encountered during the sprint, such as technical issues, resource constraints, or communication gaps. Explain how these challenges were addressed, specifying any adjustments made to processes or tools to overcome obstacles. -->
+* Codebase navigation
+  * Navigating the codebase was challenging in that it was hard to understand the components to modify in order to implement the functionality desired. Furthermore, since we worked on a relatively large project, changing one component required fixing others due to how inter-related the project components are.
+  * We addressed this challenge by spending some time understanding the codebase in order to make forward progress. This has caused some delays but it was necessary in order to meet sprint requirements.
 
+* Team availability
+  * Due to different schedules and time availability. Coordinating work was challenging. We addressed this issue through asynchronous communication via Discord.
 
 # Team Collaboration and Dynamics
 
