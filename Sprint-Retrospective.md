@@ -27,6 +27,10 @@ Using JIRA correctly to assign tasks to developers was a hugely beneficial for t
 
 <!-- Assess the effectiveness of team communication, including task coordination, role clarity, and support provided among team members. Identify areas where team collaboration can be improved for future sprints, including any suggested changes to roles or processes. -->
 
+As previously stated, the team collaboration was a strong point in our project management. Some of the strategies that helped us were daily stand-ups, task tracking using JIRA, and collaboration via a shared team chat. It was fairly effective, and there were generally few communication issues, however, as always there are things to improve.<br>
+<br>
+One of the challenges was that sometimes it took some time for people to update the status of their tickets in JIRA. This led to some delays in the approval process and made it slightly more difficult to have an understanding of the overall state of the project at any given time using the JIRA dashboard. Sometimes, the reason for this would be that a developer is working on multiple features at a time, and then sends an update only when they have completed all of them, or just at the end of their work block. The solution is better communication of the process to the developers so that they can send an update as soon as a given ticket is done, and to try to complete each part of their work linearly so that the PO and Scrum Master can make better informed decisions.
+
 
 # Process Evaluation
 
