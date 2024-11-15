@@ -3,6 +3,16 @@
 <!-- Reflect on the sprint goal and discuss whether it was fully achieved. Provide specific examples of completed work that met the sprint’s objectives. Highlight any major successes, including completed tasks, effective teamwork, or high-quality outputs that positively impacted the project. -->
 
 
+### Overview
+
+Our sprint goal was to make a number of improvements to an existing jumping game project. These improvements were to add collision indicators, add memory for high scores, add game navigation, add a settings page, allow the user to select a difficulty, add new difficulties, and modify graphics. We were able to achieve these goals throughout our sprints as planned.<br>
+<br>
+For example, we completed a story we completed a story called UI Changes for Clear State Indication, which involved adding a sound and visual display for when the user loses life in the game. The Acceptance Criteria read as such. After the developer to whom the ticket was assigned completed the content of the ticket, it was reviewed and approved by the appropriate stakeholder.
+<br>
+### Effective teamwork
+Using JIRA correctly to assign tasks to developers was a hugely beneficial for the efficiency and effectiveness of our teamwork. By assigning tasks to developers, we were able to avoid any lack of clarity in what everyone should be working on. And since tasks had predefined start and endpoints, we were able to know when tasks needed to be completed without any confusion. As the tickets were being managed well, the project ran smoothly and sprint goals were completed within the allotted time frame.
+
+
 # Challenges and Obstacles
 
 <!-- Describe any significant challenges encountered during the sprint, such as technical issues, resource constraints, or communication gaps. Explain how these challenges were addressed, specifying any adjustments made to processes or tools to overcome obstacles. -->
